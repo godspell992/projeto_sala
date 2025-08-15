@@ -1,0 +1,45 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.introSUP {
+    background-color: rgb(247, 20, 152);
+    color: aliceblue;
+    text-align: center;
+}
+
+body {
+    background-color: rgb(229, 190, 215);
+}
+
+.giff {
+    height: 150;
+    border: 4px rgb(63, 63, 63) solid;
+    margin: 10px;
+}
+
+.contatos {
+    text-align: center;
+    color: aliceblue;
+    background-color: rgb(247, 20, 152);
+    border: 3px black solid;
+}
+
+
+textarea {
+    height: 40px;
+    width: 600px;
+}
+
+.inv {
+    height: 0;
+}
+
+.invv {
+    height: 50;
+}
+
+.numbers {
+    margin: 10px;
+}

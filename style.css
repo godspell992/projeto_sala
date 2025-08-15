@@ -1,0 +1,144 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: rgb(229, 190, 215);
+}
+
+.intro {
+    margin: 0;
+    padding: 20;
+    text-align: center;
+    color: rgb(255, 255, 255);
+    background-color: rgb(247, 20, 152);
+}
+
+.imagem1 {
+    padding: 0;
+    height: 350px;
+    width: 350px;
+    display: block;
+    margin: 0 auto;
+    border: 4px  rgb(247, 20, 152) solid;
+}
+
+.valor1 {
+    color: rgb(255, 255, 255);
+    text-align: center;
+    background-color: rgb(247, 20, 152);
+    box-shadow: 30px;
+    border-style: solid;
+}
+
+
+
+/*AQ ESTA O CSS PARA A PARTE DO BOTÃO DE SUPORTE DENTRO DA PAGINA INICIAL*/
+
+.buttomSUP {
+    position: absolute;
+    top: 20px;
+    right: 10px;
+    width: 180px;
+    height: auto;
+    z-index: 1000;
+}
+
+
+
+/*AQ É O CSS DO CARRINHO*/
+
+#cart-icon {
+    position: fixed;
+    top: 10px; /* Mantido o ajuste para cima */
+    right: 220px; /* Mantido o ajuste para a esquerda */
+    cursor: pointer;
+    z-index: 9999; /* Reduzido o z-index para que a sidebar aberta possa cobri-lo */
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.cart-image {
+    width: 60px; /* Ajuste o tamanho da imagem conforme necessário */
+    height: auto;
+    display: block;
+}
+
+#cart-sidebar {
+    position: fixed;
+    top: 0;
+    right: -300px; /* Esconde a sidebar fora da tela */
+    width: 300px;
+    height: 100%;
+    background-color: #fff;
+    box-shadow: -2px 0 5px rgba(0,0,0,0.2);
+    transition: right 0.3s ease-in-out; /* Animação de deslizamento */
+    z-index: 10000; /* Alto o suficiente para cobrir tudo, inclusive o ícone quando aberta */
+    padding: 20px;
+    box-sizing: border-box; /* Inclui padding na largura total */
+    display: flex;
+    flex-direction: column;
+}
+
+#cart-sidebar.open {
+    right: 0; /* Mostra a sidebar */
+}
+
+#cart-sidebar h2 {
+    margin-top: 0;
+    color: #333;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+#cart-items {
+    list-style: none;
+    padding: 0;
+    flex-grow: 1;
+    overflow-y: auto;
+}
+
+#cart-items li {
+    background-color: #f9f9f9;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 4px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#cart-items li button {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+#cart-total {
+    font-weight: bold;
+    font-size: 1.2em;
+    margin-top: 20px;
+    display: block;
+    text-align: right;
+}
+
+#checkout-button, #close-sidebar {
+    width: 100%;
+    padding: 10px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+    font-size: 1.1em;
+}
+
+#close-sidebar {
+    background-color: #6c757d;
+}
